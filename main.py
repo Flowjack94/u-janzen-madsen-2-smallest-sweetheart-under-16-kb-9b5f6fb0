@@ -10,7 +10,7 @@ N=lambda x:x!='I'and x[0].isupper()
 for l in h:
  if l[0]=='u':
   t=l[6:]
-  if any(len(x)>2and x.lower()in w for x in W(t)):r+=[x for x in W(t)if N(x)and x not in r]
+  if any(len(x)>2 and x.lower()in w for x in W(t)):r+=[x for x in W(t)if N(x)and x not in r]
  else:c=[x.lower()for x in W(l[11:])]
 p=n+', '+M[d['mood']]+' '+' '.join(r+['always','here','for','you'])
 if[x.lower()for x in W(p)]==c:p+=' again'
